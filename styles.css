@@ -53,3 +53,40 @@ footer { border-color:var(--ink); font:.67rem "DM Mono",monospace; }
 .article-body .note { margin:42px 0; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0; font:500 .75rem/1.5 "DM Mono",monospace; text-transform:uppercase; }
 .article-footer-link { display:block; max-width:680px; margin:0 auto 75px; padding:0 22px; color:var(--ink); font:500 .75rem "DM Mono",monospace; text-transform:uppercase; }
 @media (max-width:720px) { .issue { display:none; } nav { gap:.8rem; } .writer-grid { grid-template-columns:1fr; } .story-row { grid-template-columns:12% 1fr 8%; } .story-deck,.story-author { display:none; } footer { gap:18px; align-items:flex-start; flex-direction:column; } }
+.article-figure {
+  width: min(1100px, 90vw);
+  margin: 0 auto;
+}
+
+.article-figure .article-image {
+  width: 100%;
+  display: block;
+  margin: 0;
+}
+
+.article-figure figcaption {
+  margin-top: 10px;
+  color: #5b5c57;
+  font: 0.72rem/1.45 "DM Mono", monospace;
+}
+
+.article-body {
+  line-height: 2;
+}
+
+.sources {
+  margin-top: 48px;
+  padding-top: 22px;
+  border-top: 1px solid var(--ink);
+}
+
+.sources h2 {
+  margin-bottom: 12px;
+  font: 500 0.78rem "DM Mono", monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sources p {
+  font: 0.85rem/1.65 "DM Sans", Arial, sans-serif;
+}
