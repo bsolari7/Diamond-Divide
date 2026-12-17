@@ -46,11 +46,20 @@ h1 em,h2 em,.about-statement em { font-weight:500; }
 
 .writer-card img {
   display: block;
-  width: 100%;
+  width: min(360px, calc(100% - 80px));
   height: 360px;
   min-height: 0;
+  margin: 36px auto 0;
+  border: 1px solid rgba(255, 255, 255, 0.35);
   object-fit: cover;
-  object-position: center 25%;
+}
+
+.writer-card.rust img {
+  object-position: center 65%;
+}
+
+.writer-card.blue img {
+  object-position: center 35%;
 }
 
 .writer-card div {
