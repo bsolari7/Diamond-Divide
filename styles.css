@@ -58,8 +58,8 @@ h1 em,h2 em,.about-statement em { font-weight:500; }
   object-position: center 65%;
 }
 
-.writer-card.blue img {
-  object-position: center 35%;
+.writer-card.blue > img {
+  object-position: center 12%;
 }
 
 .writer-card div {
