@@ -47,46 +47,17 @@ footer { border-color:var(--ink); font:.67rem "DM Mono",monospace; }
 .article-header h1 { font-size:clamp(3.5rem,8vw,7.3rem); margin:.2em 0; }
 .article-subhead { max-width:670px; font:clamp(1.15rem,2vw,1.5rem)/1.45 "Playfair Display",Georgia,serif; }
 .byline { margin-top:28px; font:.72rem "DM Mono",monospace; text-transform:uppercase; }
-.article-image { display:block; width:min(1100px,90vw); max-height:570px; margin:0 auto; object-fit:cover; border:1px solid var(--ink); }
-.article-body { max-width:680px; margin:65px auto 100px; padding:0 22px; font:1.12rem/1.75 "Playfair Display",Georgia,serif; }
+.article-figure { width:min(1100px,90vw); margin:0 auto; }
+.article-image { display:block; width:100%; max-height:570px; margin:0; object-fit:contain; border:1px solid var(--ink); background:var(--cream); }
+.article-figure figcaption { margin:10px 0 0; color:#5b5c57; font:.72rem/1.45 "DM Mono",monospace; }
+.inline-figure { max-width:680px; margin:42px auto; }
+.inline-figure img { display:block; width:100%; height:auto; border:1px solid var(--line); background:#fff; }
+.inline-figure figcaption { margin-top:10px; color:#5b5c57; font:.72rem/1.45 "DM Mono",monospace; }
+.article-body { max-width:680px; margin:65px auto 100px; padding:0 22px; font:1.12rem/2 "Playfair Display",Georgia,serif; }
 .article-body p:first-child::first-letter { float:left; font-size:4.8em; line-height:.7; padding:.08em .09em 0 0; color:var(--rust); }
 .article-body .note { margin:42px 0; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0; font:500 .75rem/1.5 "DM Mono",monospace; text-transform:uppercase; }
 .article-footer-link { display:block; max-width:680px; margin:0 auto 75px; padding:0 22px; color:var(--ink); font:500 .75rem "DM Mono",monospace; text-transform:uppercase; }
+.sources { margin-top:48px; padding-top:22px; border-top:1px solid var(--ink); }
+.sources h2 { margin-bottom:12px; font:500 .78rem "DM Mono",monospace; letter-spacing:.08em; text-transform:uppercase; }
+.sources p { font:.85rem/1.65 "DM Sans",Arial,sans-serif; }
 @media (max-width:720px) { .issue { display:none; } nav { gap:.8rem; } .writer-grid { grid-template-columns:1fr; } .story-row { grid-template-columns:12% 1fr 8%; } .story-deck,.story-author { display:none; } footer { gap:18px; align-items:flex-start; flex-direction:column; } }
-.article-figure {
-  width: min(1100px, 90vw);
-  margin: 0 auto;
-}
-
-.article-figure .article-image {
-  width: 100%;
-  display: block;
-  margin: 0;
-}
-
-.article-figure figcaption {
-  margin-top: 10px;
-  color: #5b5c57;
-  font: 0.72rem/1.45 "DM Mono", monospace;
-}
-
-.article-body {
-  line-height: 2;
-}
-
-.sources {
-  margin-top: 48px;
-  padding-top: 22px;
-  border-top: 1px solid var(--ink);
-}
-
-.sources h2 {
-  margin-bottom: 12px;
-  font: 500 0.78rem "DM Mono", monospace;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.sources p {
-  font: 0.85rem/1.65 "DM Sans", Arial, sans-serif;
-}
