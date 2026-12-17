@@ -61,3 +61,23 @@ footer { border-color:var(--ink); font:.67rem "DM Mono",monospace; }
 .sources h2 { margin-bottom:12px; font:500 .78rem "DM Mono",monospace; letter-spacing:.08em; text-transform:uppercase; }
 .sources p { font:.85rem/1.65 "DM Sans",Arial,sans-serif; }
 @media (max-width:720px) { .issue { display:none; } nav { gap:.8rem; } .writer-grid { grid-template-columns:1fr; } .story-row { grid-template-columns:12% 1fr 8%; } .story-deck,.story-author { display:none; } footer { gap:18px; align-items:flex-start; flex-direction:column; } }
+
+.inline-figure {
+  width: 100%;
+  max-width: 680px;
+  margin: 42px auto;
+}
+
+.inline-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.chart-figure {
+  max-width: 520px;
+}
+
+.chart-figure figcaption {
+  text-align: center;
+}
